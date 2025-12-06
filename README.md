@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**RayyanDarugar/RayyanDarugar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### My name is Rayyan Darugar. I am...
 
-Here are some ideas to get you started:
+A student at the World Bachelor of Business, a unique triple degree program with the University of Southern California, Hong Kong University of Science and Technology, and Bocconi University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on building organizations, from tech startups (like Hemut - YC X25) to enterprise clients (Adobe).
+- 🌱 I’m currently learning as much as I can – from consulting to coding and product management. 
+- 👯 I’m looking to collaborate on anything you find interesting: especially in the CPG, AI, or professional services world. 
+- 🤔 I’m looking for help with getting an internship as a freshman lol
+- 💬 Ask me about any project I've worked on!
+- 😄 Pronouns: he/him
+- ⚡ Fun fact: i love cooking
+
+### Connect with me!
+LinkedIn: linkedin.com/rayyandarugar
+Instagram: @RayyanDarugar
